@@ -2,7 +2,7 @@
 
 This repository contains analyses of behavior, fMRI, and MEG data for the emotional clock paradigm. The paradigm and normative computational modeling findings are described in Hallquist & Dombrovski (2019): https://www.sciencedirect.com/science/article/pii/S0010027718302907.
 
-## Subfolders
+## Subfolder structure
 
 - [behavioral_pilot/](https://github.com/PennStateDEPENdLab/clock_analysis/tree/master/behavioral_pilot)
    * contains pilot data and analyses using the Frank TC model for n = 36 subjects.

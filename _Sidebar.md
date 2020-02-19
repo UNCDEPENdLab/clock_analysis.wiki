@@ -2,4 +2,4 @@
 
 [FSL Pipeline for voxelwise GLM analysis](Documentation-for-fsl_pipeline-folder)
 
-[Description of deconvolution analysis](Overview-of-MEDuSA-(Mixed-Effects-Deconvolved-Signal-Analysis)-pipeline)
+[Description of deconvolution analysis](Overview-of-MEDuSA-(Multilevel-Event-locked-Deconvolved-Signal-Analysis)-pipeline)

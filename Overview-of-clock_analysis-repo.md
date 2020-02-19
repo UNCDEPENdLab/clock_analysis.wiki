@@ -11,6 +11,10 @@ This repository contains analyses of behavior, fMRI, and MEG data for the emotio
 - FSL 6.0.1 or later
 - AFNI version 19.0.26 or later 
 
+## Required resources
+
+The fsl_pipeline subfolder contains scripts for voxelwise general linear modeling using FSL 6.0.1 or later. The scripts therein assume that the analysis pipeline is running on a TORQUE-based high-performance computing cluster. These could be adapted for execution on a desktop, but the core analyses would take many weeks to run.
+
 ## Subfolder structure
 
 - [behavioral_pilot/](https://github.com/PennStateDEPENdLab/clock_analysis/tree/master/behavioral_pilot)

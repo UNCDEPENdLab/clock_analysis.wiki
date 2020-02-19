@@ -16,8 +16,8 @@ Specifically, the data presented in Figures 3 and 4 of the preprint above were g
 ## Scripts implementing MEDuSA
 
 1. The masks for the Harvard-Oxford and CoBrALab atlases of the hippocampus are warped into the MNI 2009c template space and resampled to 2.3mm isotropic.
-  - fmri/hippo_voxelwise/create_hippo_masks_cobra.bash
-  - fmri/hippo_voxelwise/transform_masks.bash
+    - fmri/hippo_voxelwise/create_hippo_masks_cobra.bash
+    - fmri/hippo_voxelwise/transform_masks.bash
 
 2. The hippocampal masks are mapped onto the long axis gradient by finding the most antero-inferior and postero-superior voxels within the mask. These are used as end points and a slope is computed that connects these points. To map the long axis onto a 0--1 normalized space (0 = most postero-superior, 1 = most antero-inferior), compute the percentile rank of each voxel along the line connecting the long axis. Write new NIfTI files for the long axis containing floating-point values representing position along the long axis.
   - fmri/hippo_voxelwise/get_hippo_voxels.R

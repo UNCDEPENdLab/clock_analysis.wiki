@@ -12,6 +12,12 @@ This repository contains analyses of behavior, fMRI, and MEG data for the emotio
    * contains multilevel Cox proportional hazard models for modeling within-trial dynamics such as effect of value or uncertainty on probability of responding at that moment.
 - fmri/
    * contains all scripts for model-based fMRI processing and analysis of clock task data, as well as brain-to-behavior analyses of GLM clusters and hippocampal voxelwise time series
+
+- fmri/keuka_brain_behavior_analyses: contains core analysis and plotting scripts for hippocampal preprint.
+   * beta_double_dissociation.R: analyzes and plots the activation betas along the hippocampal long axis for reward prediction errors and entropy of the value distribution (Figure 1b, d).
+   * beta_cluster_import_pca_clean.R: conducts factor analyses on whole-brain fMRI activation betas for entropy and prediction. Used to examine separability of hippocampal activation relative to other regions and to compute factor scores for individual differences hippocampal prediction error sensitivity.
+   * load_medusa_data.R: loads deconvolved 
+
 - meg/
    * contains scripts and data for analyzing data from the MEG session
 - td_model/

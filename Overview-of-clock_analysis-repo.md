@@ -6,22 +6,25 @@ This repository contains analyses of behavior, fMRI, and MEG data for the emotio
 
 ## Subfolders
 
-- behavioral_pilot/
+- [behavioral_pilot/](https://github.com/PennStateDEPENdLab/clock_analysis/tree/master/behavioral_pilot)
    * contains pilot data and analyses using the Frank TC model for n = 36 subjects.
-- coxme/
+- [coxme/](https://github.com/PennStateDEPENdLab/clock_analysis/tree/master/coxme)
    * contains multilevel Cox proportional hazard models for modeling within-trial dynamics such as effect of value or uncertainty on probability of responding at that moment.
-- fmri/
+- [fmri/](https://github.com/PennStateDEPENdLab/clock_analysis/tree/master/fmri)
    * contains all scripts for model-based fMRI processing and analysis of clock task data, as well as brain-to-behavior analyses of GLM clusters and hippocampal voxelwise time series
 
-- fmri/keuka_brain_behavior_analyses: contains core analysis and plotting scripts for hippocampal preprint.
+- [fmri/keuka_brain_behavior_analyses](https://github.com/PennStateDEPENdLab/clock_analysis/tree/master/fmri/keuka_brain_behavior_analyses): contains core analysis and plotting scripts for [hippocampal preprint](https://www.biorxiv.org/content/10.1101/2020.01.02.893255v1).
    * beta_double_dissociation.R: analyzes and plots the activation betas along the hippocampal long axis for reward prediction errors and entropy of the value distribution (Figure 1b, d).
    * beta_cluster_import_pca_clean.R: conducts factor analyses on whole-brain fMRI activation betas for entropy and prediction. Used to examine separability of hippocampal activation relative to other regions and to compute factor scores for individual differences hippocampal prediction error sensitivity.
    * load_medusa_data.R: loads event-locked deconvolved time series along the hippocampal long axis. Prepares these data for analysis.
    * medusa_event_locked_lmer_clean.R: conducts multilevel analyses of hippocampal activity as a function of antero-posterior location and time within trial. Used to for analyses and plots related to Figures 3 and 4 (ramping to value max and post-feedback activity, respectively).
 
-- meg/
+- [fmri/hippo_voxelwise](https://github.com/PennStateDEPENdLab/clock_analysis/tree/master/fmri/hippo_voxelwise): contains scripts for generating hippocampal masks, long axis position, and alignment of deconvolved time series to events in the experiment.
+
+- [meg/](https://github.com/PennStateDEPENdLab/clock_analysis/tree/master/meg)
    * contains scripts and data for analyzing data from the MEG session
-- td_model/
+
+- [td_model/](https://github.com/PennStateDEPENdLab/clock_analysis/tree/master/td_model)
    * (not currently used) Microstimulus temporal difference model from Ludvig and colleagues.
 
 ## Computational modeling

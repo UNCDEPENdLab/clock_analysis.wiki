@@ -14,8 +14,9 @@ This repository contains analyses of behavior, fMRI, and MEG data for the emotio
    * contains all scripts for model-based fMRI processing and analysis of clock task data, as well as brain-to-behavior analyses of GLM clusters and hippocampal voxelwise time series
 
 - [fmri/keuka_brain_behavior_analyses](https://github.com/PennStateDEPENdLab/clock_analysis/tree/master/fmri/keuka_brain_behavior_analyses): contains core analysis and plotting scripts for [hippocampal preprint](https://www.biorxiv.org/content/10.1101/2020.01.02.893255v1).
-   * beta_double_dissociation.R: analyzes and plots the activation betas along the hippocampal long axis for reward prediction errors and entropy of the value distribution (Figure 1b, d).
    * beta_cluster_import_pca_clean.R: conducts factor analyses on whole-brain fMRI activation betas for entropy and prediction. Used to examine separability of hippocampal activation relative to other regions and to compute factor scores for individual differences hippocampal prediction error sensitivity.
+   * beta_cluster_behavior_analyses_clean.R: contains multilevel analyses relating response times and 'swings' (trial-wise changes in response times) to individual differences in hippocampal sensitivity to reward prediction errors and entropy, extracted from voxelwise GLM analyses. Used for analyses related to Figure 1e-h).
+   * beta_double_dissociation.R: analyzes and plots the activation betas along the hippocampal long axis for reward prediction errors and entropy of the value distribution (Figure 1b, d).
    * load_medusa_data.R: loads event-locked deconvolved time series along the hippocampal long axis. Prepares these data for analysis.
    * medusa_event_locked_lmer_clean.R: conducts multilevel analyses of hippocampal activity as a function of antero-posterior location and time within trial. Used to for analyses and plots related to Figures 3 and 4 (ramping to value max and post-feedback activity, respectively).
 

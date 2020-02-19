@@ -21,7 +21,7 @@ This repository contains analyses of behavior, fMRI, and MEG data for the emotio
 - [fmri/hippo_voxelwise](https://github.com/PennStateDEPENdLab/clock_analysis/tree/master/fmri/hippo_voxelwise): contains scripts for generating hippocampal masks, long axis position, and alignment of deconvolved time series to events in the experiment.
 
 - [meg/](https://github.com/PennStateDEPENdLab/clock_analysis/tree/master/meg)
-   * contains scripts and data for analyzing data from the MEG session
+   * contains data from the MEG session and analysis scripts
 
 - [td_model/](https://github.com/PennStateDEPENdLab/clock_analysis/tree/master/td_model)
    * (not currently used) Microstimulus temporal difference model from Ludvig and colleagues.

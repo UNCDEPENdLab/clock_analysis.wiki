@@ -1,5 +1,3 @@
-# Clock analysis repository
-
 ## Overview
 
 This repository contains analyses of behavior, fMRI, and MEG data for the emotional clock paradigm. The paradigm and normative computational modeling findings are described in Hallquist & Dombrovski (2019): https://www.sciencedirect.com/science/article/pii/S0010027718302907.

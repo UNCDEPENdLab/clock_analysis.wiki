@@ -2,6 +2,15 @@
 
 This repository contains analyses of behavior, fMRI, and MEG data for the emotional clock paradigm. The paradigm and normative computational modeling findings are described in Hallquist & Dombrovski (2019): https://www.sciencedirect.com/science/article/pii/S0010027718302907.
 
+## Required software
+
+- R 3.6 or later
+- R packages: tidyverse, lme4, afex, coxme
+- MATLAB 2015b or later
+- VBA-toolbox: https://github.com/MBB-team/VBA-toolbox
+- FSL 6.0.1 or later
+- AFNI version 19.0.26 or later 
+
 ## Subfolder structure
 
 - [behavioral_pilot/](https://github.com/PennStateDEPENdLab/clock_analysis/tree/master/behavioral_pilot)

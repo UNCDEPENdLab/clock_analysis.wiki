@@ -16,7 +16,8 @@ This repository contains analyses of behavior, fMRI, and MEG data for the emotio
 - fmri/keuka_brain_behavior_analyses: contains core analysis and plotting scripts for hippocampal preprint.
    * beta_double_dissociation.R: analyzes and plots the activation betas along the hippocampal long axis for reward prediction errors and entropy of the value distribution (Figure 1b, d).
    * beta_cluster_import_pca_clean.R: conducts factor analyses on whole-brain fMRI activation betas for entropy and prediction. Used to examine separability of hippocampal activation relative to other regions and to compute factor scores for individual differences hippocampal prediction error sensitivity.
-   * load_medusa_data.R: loads deconvolved 
+   * load_medusa_data.R: loads event-locked deconvolved time series along the hippocampal long axis. Prepares these data for analysis.
+   * medusa_event_locked_lmer_clean.R: conducts multilevel analyses of hippocampal activity as a function of antero-posterior location and time within trial. Used to for analyses and plots related to Figures 3 and 4 (ramping to value max and post-feedback activity, respectively).
 
 - meg/
    * contains scripts and data for analyzing data from the MEG session

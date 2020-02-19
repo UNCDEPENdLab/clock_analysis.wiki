@@ -1,4 +1,4 @@
-[Overview of repository](Overview-of-clock-analysis)
+[Overview of repository](Overview-of-clock_analysis-repo)
 
 [FSL Pipeline for voxelwise GLM analysis](Documentation-for-fsl_pipeline-folder)
 

@@ -2,7 +2,7 @@ Our preprint, Dombrovski, Luna, & Hallquist (https://www.biorxiv.org/content/10.
 
 ## Overview of MEDuSA procedure
 
-Specifically, the data presented in Figures 3 and 4 of the preprint above were generated using the approach below. We have termed this analysis MEDuSA: Multilevel Event-related Deconvolved Signal Analysis. As the name suggests, the approach builds on the following procedures:
+Specifically, the data presented in Figures 3 and 4 of the preprint above were generated using the approach below. We have termed this analysis MEDuSA: Mixed Effects Deconvolved Signal Analysis. As the name suggests, the approach builds on the following procedures:
 
 1. Generate masks of voxels within a structure of interest.
 2. Run the [Bush & Cisler 2013](https://www.ncbi.nlm.nih.gov/pubmed/23602664) deconvolution algorithm on the preprocessed fMRI data for each run. Save the voxelwise deconvolved time series into a structured CSV file containing deconvolved time series for all voxels, runs, and subjects.
